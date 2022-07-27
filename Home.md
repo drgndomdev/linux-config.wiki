@@ -1,3 +1,4 @@
-Welcome to the linux-config wiki!
+Welcome to the Linux-config wiki!
 
-## The wiki page is not completed yet
+## Available scripts:
+- RPI_ubuntu.sh, provides a minimal installer with no GUI for Ubuntu Core, targetted at Raspberry Pi devices.
