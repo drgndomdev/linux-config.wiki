@@ -16,20 +16,20 @@ In case you get exceptions try this command: <br>
 ``bash rpi_ubuntu.sh`` 
 
 ### List of packages:
-- NeoVim
+- [NeoVim](https://neovim.io/charter/)
 - Git
-- zsh
+- [zsh](https://ohmyz.sh/)
 - wget
-- Lua
-- htop
-- nodejs
-- npm
+- [Lua](https://www.lua.org/about.html)
+- [htop](https://htop.dev/)
+- [nodejs](https://nodejs.org/en/)
+- [npm](https://www.npmjs.com/)
 - build-essential
-- llvm
-- clang
+- [llvm](https://llvm.org/)
+- [clang](https://clang.llvm.org/)
 - dpkg-dev
-- golang
-- kitty 
-- nala
-- python3-pip
+- [golang](https://go.dev/)
+- [kitty](https://sw.kovidgoyal.net/kitty/) 
+- [Nala](https://gitlab.com/volian/nala)
+- [python3-pip](https://pypi.org/)
 
